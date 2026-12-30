@@ -3,7 +3,7 @@
 
 </p>
 
-<h1 align="center">Tracer v1.0.0</h1>
+<h1 align="center">Tracer</h1>
 
 <p align="center">
   RF Impedance Matching, Smith Chart &amp; Component Tool for Windows<br/>
