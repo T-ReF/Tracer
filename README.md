@@ -29,8 +29,8 @@ I built it because checking variable vacuum capacitor (VVC) voltage/current rati
 
 Grab the latest Windows build from the [**Releases**](https://github.com/T-ReF/Tracer/releases) page.
 
-- **Installer (`Tracer_v1.0.0_Setup.exe`)** — standard Windows installer.
-- **Portable (`Tracer_v1.0.0_Portable.zip`)** — unzip anywhere and run `Tracer_v100.exe`. No Python installation required.
+- **Installer (`Tracer_v1.1.3_Setup.exe`)** — standard Windows installer.
+- **Portable (`Tracer_v1.1.3_Portable.zip`)** — unzip anywhere and run `Tracer_v100.exe`. No Python installation required.
 
 > Tested on Windows 10 / 11 (64-bit). Because the binary is not code-signed yet, Windows SmartScreen may show a warning on first launch — click *More info → Run anyway*.
 
@@ -71,8 +71,8 @@ If you run into a bug, notice a calculation discrepancy, or want a capacitor pre
 
 [**Releases**](https://github.com/T-ReF/Tracer/releases) 페이지에서 최신 Windows 실행 파일을 받을 수 있습니다.
 
-- **설치 버전 (`Tracer_v1.0.0_Setup.exe`)** — 일반 Windows 설치 파일
-- **포터블 버전 (`Tracer_v1.0.0_Portable.zip`)** — 압축 해제 후 `Tracer_v100.exe` 바로 실행 (별도 Python 설치 불필요)
+- **설치 버전 (`Tracer_v1.1.3_Setup.exe`)** — 일반 Windows 설치 파일
+- **포터블 버전 (`Tracer_v1.1.3_Portable.zip`)** — 압축 해제 후 `Tracer_v100.exe` 바로 실행 (별도 Python 설치 불필요)
 
 > Windows 10 / 11 (64-bit) 환경에서 테스트했습니다. 코드 서명이 없는 개인 빌드라 첫 실행 시 Windows SmartScreen 경고가 뜰 수 있으며, *추가 정보 → 실행*을 누르시면 됩니다.
 
